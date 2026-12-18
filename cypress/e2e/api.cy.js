@@ -28,7 +28,7 @@ describe(' REST API TESTS - JSONPlaceholder', () => {
     })
   })
 
-  it('API-02: [POST] Should create a new resource and and check the 201 created status', () => {
+  it('API-02: [POST] Should create a new resource and check the 201 created status', () => {
     const { newPost } = postsData
 
     PostsApi.createPost(newPost).then((response) => {
