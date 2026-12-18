@@ -1,4 +1,4 @@
-![Cypress E2E & API Tests](https://github.com)
+[![Cypress E2E & API Tests](https://github.com/Tomasz-P95/cypress-portfolio/actions/workflows/cypress.yml/badge.svg)](https://github.com/Tomasz-P95/cypress-portfolio/actions/workflows/cypress.yml)
 # Cypress E2E, API & Network Interception Portfolio
 
 Automated test suite built with **Cypress** and **JavaScript**, demonstrating scalable test architecture across UI flows, REST APIs, and network-level edge cases.
