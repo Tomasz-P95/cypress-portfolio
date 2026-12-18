@@ -1,0 +1,13 @@
+{
+  "newPost": {
+    "title": "Testowy wpis QA",
+    "body": "Automatyzacja testów API w Cypress",
+    "userId": 1
+  },
+  "updatedPost": {
+    "id": 1,
+    "title": "Zaktualizowany tytuł posta",
+    "body": "Nowa treść po aktualizacji",
+    "userId": 1
+  }
+}

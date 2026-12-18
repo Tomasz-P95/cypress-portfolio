@@ -1,0 +1,10 @@
+{
+  "stubbedComment": {
+    "postId": 1,
+    "id": 999,
+    "name": "Mocked QA Portfolio Comment",
+    "email": "qa.senior@example.com",
+    "body": "Ten tekst został wstrzyknięty przez cy.intercept() zamiast prawdziwej odpowiedzi z serwera."
+  },
+  "errorMessage": "Whoa, this comment does not exist"
+}
